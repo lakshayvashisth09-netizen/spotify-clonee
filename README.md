@@ -33,17 +33,20 @@ A full-stack Spotify-inspired music streaming application built using MERN stack
 ---
 
 ## ✨ Features
+## Features
 
 - Google Authentication (Clerk)
-- Music Player with controls
-- Playlist system
-- Like songs
+- Music Player with Play, Pause, Next & Previous controls
+- Volume control with interactive slider
+- Playlist creation and management
+- Like / Favorite songs
 - Real-time friend activity
-- Chat system
-- Responsive layout
-- Admin upload support
-
----
+- Real-time chat system
+- Online / Offline user status
+- See what friends are listening to in real time
+- Admin Dashboard for uploading albums and songs
+- Analytics dashboard with aggregated insights
+- Fully responsive design
 
 ## 🔐 Authentication Flow
 
